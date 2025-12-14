@@ -6,7 +6,7 @@ Esta guía proporciona los pasos necesarios para activar Windows y Microsoft Off
 
 ---
 
-## 📘 Activación de Windows
+## 🔷 Activación de Windows
 
 ### Requisitos Previos
 - Ejecutar Command Prompt (CMD) como **Administrador**
@@ -47,7 +47,7 @@ slmgr /xpr
 
 ---
 
-## 📗 Activación de Microsoft Office
+## 🔶 Activación de Microsoft Office
 
 ### Requisitos Previos
 - Ejecutar Command Prompt (CMD) como **Administrador**
